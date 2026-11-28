@@ -6,7 +6,7 @@
 
 ScoreCut Studio is a music-notation capture and cleanup app. Your imported media, captured frames, edited pages, exported PDFs, audio files, and project files stay on your device, in folders you choose, and — on iPhone, iPad, and Mac with **Sync via iCloud** on — in your own iCloud account. They are never sent to ScoreCut servers.
 
-ScoreCut Studio uses optional account, subscription, desktop-pairing, and cloud shared-configuration services. These services collect the limited data needed to sign in, manage subscriptions, unlock paid features across your devices, and, only if you enable it, upload shared video-configuration JSON that can help other users process the same video.
+ScoreCut Studio uses optional account, purchase, desktop-pairing, and cloud shared-configuration services. These services collect the limited data needed to sign in, record your Pro purchase, unlock paid features across your devices, and, only if you enable it, upload shared video-configuration JSON that can help other users process the same video.
 
 ScoreCut Studio does not use advertising, third-party ad SDKs, or cross-app tracking.
 
@@ -37,17 +37,17 @@ When **Sync via iCloud** is on (it is on by default and can be turned off in Pre
 
 Score Play's **Mirror** shows the score you are reading on your other devices on the same local network. The devices find each other on that network and send the score directly to one another; nothing goes through ScoreCut servers.
 
-### Account and subscription data
+### Account and purchase data
 
-If you sign in, subscribe, restore purchases, pair a desktop, or manage your account, ScoreCut Studio may process:
+If you sign in, buy Pro, restore purchases, pair a desktop, or manage your account, ScoreCut Studio may process:
 
 - Your sign-in identifier and basic profile, such as email address, name (when your Apple or Google account shares it at sign-in), Sign in with Apple identifier, Google sign-in identifier, and Firebase user ID
-- Subscription status, product identifier, renewal or expiry state, and related purchase-event metadata from RevenueCat, Apple, and Google Play
+- Purchase status (whether your account has Pro), product identifier, refund state, and related purchase-event metadata from RevenueCat, Apple, and Google Play
 - Desktop-pairing metadata, such as a generated install ID, operating system, hostname, pairing time, last-seen time, and revocation status
 - Device/account trial evidence used only to enforce the free trial — an Apple DeviceCheck token on iOS, a signed trial receipt, a hardware identifier on macOS and Android (stored only as a salted hash), and hashed account-identity claims. These are processed for fraud and abuse prevention and are not used for advertising or cross-app tracking.
 - Account-deletion requests and related operational logs
 
-This data is used for app functionality: authentication, subscription entitlement, purchase restore, desktop unlock, fraud and abuse prevention, support, and account deletion.
+This data is used for app functionality: authentication, Pro entitlement, purchase restore, desktop unlock, fraud and abuse prevention, support, and account deletion.
 
 ### Optional shared video configurations
 
@@ -80,14 +80,14 @@ Local app data is stored in storage your operating system manages for the app, e
 
 With **Sync via iCloud** on, the workspace is also stored in your iCloud account's private CloudKit database, as described above.
 
-Account, subscription, desktop-pairing, and optional shared-configuration data is stored using Firebase and Google Cloud services. Subscription events are processed through RevenueCat. Apple processes App Store purchases and Sign in with Apple under Apple's privacy policy. Google processes Google sign-in and, on Android, Google Play purchases under Google's privacy policy.
+Account, purchase, desktop-pairing, and optional shared-configuration data is stored using Firebase and Google Cloud services. Purchase events are processed through RevenueCat. Apple processes App Store purchases and Sign in with Apple under Apple's privacy policy. Google processes Google sign-in and, on Android, Google Play purchases under Google's privacy policy.
 
 ## Third-party services
 
 ScoreCut Studio uses:
 
 - **Firebase / Google Cloud** — authentication, Firestore, Cloud Functions, Cloud Storage, and desktop-pairing support
-- **RevenueCat** — subscription receipt and entitlement processing
+- **RevenueCat** — purchase receipt and entitlement processing
 - **Apple App Store / StoreKit / Sign in with Apple / DeviceCheck** — purchases and restore purchases on iOS/macOS, Apple sign-in, and per-device free-trial abuse prevention
 - **Apple iCloud (CloudKit)** — Sync via iCloud between your own Apple devices
 - **Google ML Kit** (Android) — on-device text recognition and document scanning
@@ -102,7 +102,7 @@ ScoreCut Studio does not knowingly collect personal information from children un
 
 ## Account deletion and data requests
 
-You can delete your account from inside the app. Account deletion removes your Firebase account data used by ScoreCut Studio, including subscription-entitlement documents, desktop-pairing records, and account-trial records, and also requests deletion of your RevenueCat customer record. To prevent repeated free-trial abuse, ScoreCut may retain server-only hashed trial claims that are not readable by app clients and are used only to decide future trial eligibility. Deleting your ScoreCut account does not automatically cancel a store subscription; you must cancel subscriptions through Apple (App Store) or Google Play, depending on where you purchased.
+You can delete your account from inside the app. Account deletion removes your Firebase account data used by ScoreCut Studio, including Pro-entitlement records, desktop-pairing records, and account-trial records, and also requests deletion of your RevenueCat customer record. To prevent repeated free-trial abuse, ScoreCut may retain server-only hashed trial claims that are not readable by app clients and are used only to decide future trial eligibility. Deleting your ScoreCut account doesn't refund a purchase; refunds are handled by Apple (App Store) or Google Play, depending on where you bought Pro.
 
 Shared configurations that you contributed to the cloud corpus may not be automatically removed by in-app account deletion because they may already have been used, endorsed, reported, or forked by other users. To request removal of shared configurations you submitted, email **scorecutstudio@gmail.com**. We may delete, tombstone, or anonymize shared-configuration records as needed for moderation, abuse prevention, legal compliance, and operational integrity.
 
