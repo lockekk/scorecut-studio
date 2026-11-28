@@ -88,7 +88,7 @@ ScoreCut Studio uses:
 
 - **Firebase / Google Cloud** — authentication, Firestore, Cloud Functions, Cloud Storage, and desktop-pairing support
 - **RevenueCat** — purchase receipt and entitlement processing
-- **Apple App Store / StoreKit / Sign in with Apple / DeviceCheck** — purchases and restore purchases on iOS/macOS, Apple sign-in, and per-device free-trial abuse prevention
+- **Apple App Store / StoreKit / Sign in with Apple / DeviceCheck** — purchases and restore purchases on iPhone and iPad, Apple sign-in, and per-device free-trial abuse prevention
 - **Apple iCloud (CloudKit)** — Sync via iCloud between your own Apple devices
 - **Google ML Kit** (Android) — on-device text recognition and document scanning
 - **Google Play / Google Play Billing** — purchases and restore purchases on Android
