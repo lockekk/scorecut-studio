@@ -1,10 +1,10 @@
 # Privacy Policy — ScoreCut Studio
 
-**Last updated: 2026-07-03**
+**Last updated: 2026-11-29**
 
 ## Summary
 
-ScoreCut Studio is a music-notation capture and cleanup app. Your imported media, captured frames, edited pages, exported PDFs, audio files, and project files stay on your device or in folders you choose.
+ScoreCut Studio is a music-notation capture and cleanup app. Your imported media, captured frames, edited pages, exported PDFs, audio files, and project files stay on your device, in folders you choose, and — on iPhone, iPad, and Mac with **Sync via iCloud** on — in your own iCloud account. They are never sent to ScoreCut servers.
 
 ScoreCut Studio uses optional account, subscription, desktop-pairing, and cloud shared-configuration services. These services collect the limited data needed to sign in, manage subscriptions, unlock paid features across your devices, and, only if you enable it, upload shared video-configuration JSON that can help other users process the same video.
 
@@ -28,6 +28,14 @@ The following stays on your device or in folders you explicitly choose:
 - Captured frames, exported pages, and saved PDFs
 
 ScoreCut Studio does not upload your source videos, source images, audio files, exported PDFs, captured frame images, or page images to ScoreCut servers as part of normal processing.
+
+### Sync via iCloud (iPhone, iPad, Mac)
+
+When **Sync via iCloud** is on (it is on by default and can be turned off in Preferences), ScoreCut Studio copies the files in its workspace folder — score images, PDFs, audio, and your Score Play library, notes and markings — between your devices through the private CloudKit database of your own iCloud account. Videos and zip files are not synced. This data is stored by Apple under Apple's iCloud terms and privacy policy; it is private to your iCloud account and the developer cannot read it.
+
+### Mirroring between your devices
+
+Score Play's **Mirror** shows the score you are reading on your other devices on the same local network. The devices find each other on that network and send the score directly to one another; nothing goes through ScoreCut servers.
 
 ### Account and subscription data
 
@@ -60,8 +68,9 @@ Cloud shared configurations may be visible to other signed-in users who open a m
 
 ScoreCut Studio requests the following permissions, used solely for the features described:
 
-- **Camera** — to scan desktop-pairing QR codes. Camera frames are processed on-device only.
-- **Photo Library** — to let you import sheet-music images and select QR-code images you have saved. Read-only; we do not write back to your photo library.
+- **Camera** — to scan sheet music into Score Play, and to scan the QR codes your other devices show to pair or mirror them. Camera images are processed on-device only. On Android, the document scanner is provided by Google Play services and also runs on the device.
+- **Photo Library** — to let you import sheet-music images and select QR-code images you have saved. ScoreCut Studio adds an image to your photo library only when you choose **Save Image** when sharing a page.
+- **Local Network** — to find your other devices for Mirror, as described above.
 - **Files** — to let you choose where to save exported pages and to import files you select. We only access files you explicitly pick.
 - **Microphone** — *not used.* The audio features in ScoreCut Studio process audio extracted from video files you provide; the microphone is never recorded.
 
@@ -69,7 +78,7 @@ ScoreCut Studio requests the following permissions, used solely for the features
 
 Local app data is stored in storage your operating system manages for the app, either inside the app's private container or in folders you explicitly choose using the file picker.
 
-If you enable iCloud Drive sync in ScoreCut Studio, exported output files may be saved to your iCloud Drive app container and handled under Apple's iCloud terms and privacy policy.
+With **Sync via iCloud** on, the workspace is also stored in your iCloud account's private CloudKit database, as described above.
 
 Account, subscription, desktop-pairing, and optional shared-configuration data is stored using Firebase and Google Cloud services. Subscription events are processed through RevenueCat. Apple processes App Store purchases and Sign in with Apple under Apple's privacy policy. Google processes Google sign-in and, on Android, Google Play purchases under Google's privacy policy.
 
@@ -80,6 +89,8 @@ ScoreCut Studio uses:
 - **Firebase / Google Cloud** — authentication, Firestore, Cloud Functions, Cloud Storage, and desktop-pairing support
 - **RevenueCat** — subscription receipt and entitlement processing
 - **Apple App Store / StoreKit / Sign in with Apple / DeviceCheck** — purchases and restore purchases on iOS/macOS, Apple sign-in, and per-device free-trial abuse prevention
+- **Apple iCloud (CloudKit)** — Sync via iCloud between your own Apple devices
+- **Google ML Kit** (Android) — on-device text recognition and document scanning
 - **Google Play / Google Play Billing** — purchases and restore purchases on Android
 - **Google Sign-In** — optional Google account sign-in
 
