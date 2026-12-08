@@ -1,6 +1,6 @@
 # Privacy Policy — ScoreCut Studio
 
-**Last updated: 2026-11-29**
+**Last updated: 2026-12-08**
 
 ## Summary
 
@@ -72,7 +72,7 @@ ScoreCut Studio requests the following permissions, used solely for the features
 - **Photo Library** — to let you import sheet-music images and select QR-code images you have saved. ScoreCut Studio adds an image to your photo library only when you choose **Save Image** when sharing a page.
 - **Local Network** — to find your other devices for Mirror, as described above.
 - **Files** — to let you choose where to save exported pages and to import files you select. We only access files you explicitly pick.
-- **Microphone** — *not used.* The audio features in ScoreCut Studio process audio extracted from video files you provide; the microphone is never recorded.
+- **Microphone** (iPhone, iPad, and Mac) — to record you playing along with a track in Score Play, only after you tap the record button. Recordings are saved with the score on your device and, with **Sync via iCloud** on, in your iCloud account. They are never sent to ScoreCut servers.
 
 ## Where data is stored
 
