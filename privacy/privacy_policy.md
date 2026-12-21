@@ -1,6 +1,6 @@
 # Privacy Policy — ScoreCut Studio
 
-**Last updated: 2026-12-08**
+**Last updated: 2026-12-11**
 
 ## Summary
 
@@ -51,7 +51,7 @@ This data is used for app functionality: authentication, Pro entitlement, purcha
 
 ### Optional shared video configurations
 
-If you enable **Share configs to the cloud**, ScoreCut Studio may upload shared video-configuration JSON to Firebase/Google Cloud. This feature is optional. Local shared-config import/export can still work without cloud sharing.
+If you enable **Share score edits**, ScoreCut Studio may upload shared video-configuration JSON to Firebase/Google Cloud. This feature is optional. Local shared-config import/export can still work without cloud sharing.
 
 Shared configuration JSON may include:
 
